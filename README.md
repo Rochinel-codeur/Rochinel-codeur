@@ -87,43 +87,16 @@ I'm interested in collaborating on software that solves real problems.</p>
 
 <p align="center">
   <a href="mailto:lontchirochinel@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/email-dark.svg"><img src="assets/social/email-light.svg" alt="Send me an email" width="142" height="48"></picture></a>
+  <img src="assets/social/spacer.svg" alt="" width="142" height="1">
   <a href="https://github.com/Rochinel-codeur"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/github-dark.svg"><img src="assets/social/github-light.svg" alt="My GitHub profile" width="142" height="48"></picture></a>
 </p>
 
 <h3 align="center">Follow RochDev</h3>
 
 <p align="center">
-  <a href="https://www.youtube.com/@RochinelLontchi">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/social/youtube-dark.svg">
-      <img src="assets/social/youtube-light.svg" alt="YouTube — Rochinel Lontchi channel" width="142" height="48">
-    </picture>
-  </a>
-  <a href="https://www.tiktok.com/@rochdev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/social/tiktok-dark.svg">
-      <img src="assets/social/tiktok-light.svg" alt="TikTok — @rochdev" width="142" height="48">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/company/rochdev/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/social/linkedin-dark.svg">
-      <img src="assets/social/linkedin-light.svg" alt="LinkedIn — RochDev company page" width="142" height="48">
-    </picture>
-  </a>
-  <a href="https://x.com/Rochinelrochdev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/social/x-dark.svg">
-      <img src="assets/social/x-light.svg" alt="X — @Rochinelrochdev" width="142" height="48">
-    </picture>
-  </a>
-  <a href="https://www.facebook.com/profile.php?id=61579427145103">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/social/facebook-dark.svg">
-      <img src="assets/social/facebook-light.svg" alt="Facebook — RochDev page" width="142" height="48">
-    </picture>
-  </a>
+  <a href="https://www.linkedin.com/company/rochdev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/linkedin-dark.svg"><img src="assets/social/linkedin-light.svg" alt="LinkedIn — RochDev company page" width="142" height="48"></picture></a>
+  <a href="https://www.youtube.com/@RochinelLontchi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/youtube-dark.svg"><img src="assets/social/youtube-light.svg" alt="YouTube — Rochinel Lontchi channel" width="142" height="48"></picture></a>
+  <a href="https://x.com/Rochinelrochdev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/x-dark.svg"><img src="assets/social/x-light.svg" alt="X — @Rochinelrochdev" width="142" height="48"></picture></a>
+  <a href="https://www.tiktok.com/@rochdev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/tiktok-dark.svg"><img src="assets/social/tiktok-light.svg" alt="TikTok — @rochdev" width="142" height="48"></picture></a>
+  <a href="https://www.facebook.com/profile.php?id=61579427145103"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/facebook-dark.svg"><img src="assets/social/facebook-light.svg" alt="Facebook — RochDev page" width="142" height="48"></picture></a>
 </p>
