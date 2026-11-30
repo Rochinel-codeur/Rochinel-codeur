@@ -84,3 +84,11 @@ Backend is my main practice; I'm deepening software architecture, UML, Docker & 
 Let's talk about the problem and build something useful.
 
 [Email](mailto:lontchirochinel@gmail.com) · [GitHub](https://github.com/Rochinel-codeur)
+
+### Follow RochDev
+
+<a href="https://www.youtube.com/@RochinelLontchi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/youtube-dark.svg"><img src="assets/social/youtube-light.svg" alt="YouTube — RochDev" width="142" height="48"></picture></a>
+<a href="https://www.linkedin.com/company/rochdev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/linkedin-dark.svg"><img src="assets/social/linkedin-light.svg" alt="LinkedIn — RochDev" width="142" height="48"></picture></a>
+<a href="https://www.tiktok.com/@rochdev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/tiktok-dark.svg"><img src="assets/social/tiktok-light.svg" alt="TikTok — RochDev" width="142" height="48"></picture></a>
+<a href="https://x.com/Rochinelrochdev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/x-dark.svg"><img src="assets/social/x-light.svg" alt="X — RochDev" width="142" height="48"></picture></a>
+<a href="https://www.facebook.com/profile.php?id=61579427145103"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/facebook-dark.svg"><img src="assets/social/facebook-light.svg" alt="Facebook — RochDev" width="142" height="48"></picture></a>
