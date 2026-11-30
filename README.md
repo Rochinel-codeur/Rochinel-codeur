@@ -78,16 +78,19 @@ Backend is my main practice; I'm deepening software architecture, UML, Docker & 
 
 <sub>Daily refresh · Last successful images retained · Static calendar available with reduced motion.</sub>
 
-## Connect
+## Let's Connect
 
-**Have an idea worth building?**<br>
-Let's talk about the problem and build something useful.
+<h3 align="center">Let's build something meaningful.</h3>
 
-[Email](mailto:lontchirochinel@gmail.com) · [GitHub](https://github.com/Rochinel-codeur)
+<p align="center">Have a project in mind or an idea to explore?<br>
+I'm interested in collaborating on software that solves real problems.</p>
 
-### Follow RochDev
+<p align="center">
+  <a href="mailto:lontchirochinel@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/email-dark.svg"><img src="assets/social/email-light.svg" alt="Send me an email" width="142" height="48"></picture></a>
+  <a href="https://github.com/Rochinel-codeur"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/github-dark.svg"><img src="assets/social/github-light.svg" alt="My GitHub profile" width="142" height="48"></picture></a>
+</p>
 
-<p align="center">Connect with RochDev across these platforms.</p>
+<h3 align="center">Follow RochDev</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/company/rochdev/">
